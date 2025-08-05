@@ -1,0 +1,2 @@
+# kurwa
+AI Chat
